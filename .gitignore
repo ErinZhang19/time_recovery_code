@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+*.env
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Project outputs and large artifacts
+outputs/
+rnns/
+checkpoints/
+logs/
+eval_outputs/
+notebook/
+*.pt
+*.pth
+*.pkl
+*.mat
+*.log
+*.tmp
+
+# Papers and generated reports
+paper/
+*.pdf
