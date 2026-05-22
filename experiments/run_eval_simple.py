@@ -218,8 +218,6 @@ def main():
         plt.figure(fig_num)
         plt.savefig(os.path.join(save_dir, f"figure_{i}.png"), dpi=200, bbox_inches="tight")
 
-    print(f"\n✅ All evaluation figures saved to: {save_dir}\n")
-
 
 if __name__ == "__main__":
     main()

@@ -14,7 +14,6 @@ experiments/  Training and evaluation entry-point scripts
 analysis/     Plotting, consolidation, and recovery-analysis scripts
 slurm/        Example SLURM job scripts
 data/         Small metadata/config CSVs used by experiments
-docs/         Project notes and result summaries
 ```
 
 ## Setup
@@ -23,6 +22,12 @@ docs/         Project notes and result summaries
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+```
+
+For analysis scripts that use seaborn:
+
+```bash
+pip install -r requirements-analysis.txt
 ```
 
 Run scripts from the repository root with `src/` on `PYTHONPATH`:
